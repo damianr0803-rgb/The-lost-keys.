@@ -1,0 +1,16 @@
+{
+  "id": "world_071",
+  "name": "DAMIAN — Starter Project",
+  "author": "Teacher starter for DAMIAN",
+  "description": "Reference student home for the class multiverse.",
+  "iconColor": "purple",
+  "position": {
+    "x": 1024,
+    "y": 384
+  },
+  "width": 32,
+  "height": 32,
+  "locked": false,
+  "platformerLevelId": "world_071_platformer",
+  "rewardId": "key_world_071"
+}
