@@ -112,7 +112,7 @@ registerStudentPack({
     goal: { x: 820, y: 480, width: 40, height: 80, requires: ["find_key"] },
     // Touch the item to collect it. x/y are its top-left corner in pixels.
     collectibles: [
-      { id: "lab_key", label: "Key", x: 250, y: 530, width: 24, height: 24 }
+      { id: "lab_key", label: "Key", x: 400, y: 400, width: 24, height:20 }
     ],
     // Every item ID in collect must be picked up during this attempt.
     objectives: [
@@ -130,7 +130,6 @@ registerStudentPack({
       { x: 300, y: 300, width: 80, height: 24 }
     ],
     hazards: [
-      { x: 500, y: 536, width: 64, height: 24 }
     ]
   }
 });
